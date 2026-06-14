@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kuhoo (કુહૂ) — Mehsana's finest family restaurant. Dine-in, Drive-through & Delivery. Experience world cuisine with Indian soul. ₹400–1,600. Rated 4.6★ by 2,070+ guests.">
+  <title>Kuhoo કુહૂ — Fine Family Dining, Mehsana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Gujarati:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-bird">કુહૂ</div>
+      <div class="loader-text">Kuhoo</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="logo-gujarati">કુહૂ</span>
+        <span class="logo-english">Kuhoo</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">Our Story</a>
+        <a href="#menu" class="nav-link" data-section="menu">Menu</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+        <a href="#reviews" class="nav-link" data-section="reviews">Reviews</a>
+        <a href="#contact" class="nav-link" data-section="contact">Visit Us</a>
+      </div>
+      <div class="nav-actions">
+        <a href="tel:8160368400" class="nav-phone" id="nav-phone" aria-label="Call us">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+        <button class="btn-reserve" id="btn-reserve-nav">Reserve Table</button>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <a href="#home" class="mobile-link" data-section="home">Home</a>
+      <a href="#about" class="mobile-link" data-section="about">Our Story</a>
+      <a href="#menu" class="mobile-link" data-section="menu">Menu</a>
+      <a href="#gallery" class="mobile-link" data-section="gallery">Gallery</a>
+      <a href="#reviews" class="mobile-link" data-section="reviews">Reviews</a>
+      <a href="#contact" class="mobile-link" data-section="contact">Visit Us</a>
+      <button class="btn-reserve mobile-reserve" id="btn-reserve-mobile">Reserve Table</button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Kuhoo restaurant ambience" class="hero-bg-img" id="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span>Rated 4.6 by 2,070+ Guests</span>
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-title-line">Where Every Meal</span>
+        <span class="hero-title-line accent">Becomes a Memory</span>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">World cuisine with Indian soul — Dine-in, Drive-through & Delivery in Mehsana</p>
+      <div class="hero-cta" id="hero-cta">
+        <button class="btn-primary" id="btn-reserve-hero">
+          <span>Reserve Your Table</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <a href="#menu" class="btn-secondary" id="btn-menu-hero">
+          <span>Explore Menu</span>
+        </a>
+      </div>
+      <div class="hero-services" id="hero-services">
+        <div class="service-chip">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/></svg>
+          <span>Dine-in</span>
+        </div>
+        <div class="service-chip">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l2 2 4-4"/></svg>
+          <span>Drive-through</span>
+        </div>
+        <div class="service-chip">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <span>No-contact Delivery</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" id="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images" id="about-images">
+          <div class="about-img-main">
+            <img src="images/celebration.png" alt="Celebrations at Kuhoo" loading="lazy">
+          </div>
+          <div class="about-stat-card" id="about-stat">
+            <div class="stat-number">2,070+</div>
+            <div class="stat-label">Happy Reviews</div>
+            <div class="stat-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="about-content" id="about-content">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">A Culinary Sanctuary <br>in the Heart of Mehsana</h2>
+          <p class="about-text">Named after the melodious call of the Koel bird — <em>Kuhoo (કુહૂ)</em> — our restaurant is a serene escape where global flavours meet Gujarat's warmest hospitality. Step into a lush, jungle-inspired ambience that transforms every meal into a celebration.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🌿</div>
+              <div>
+                <strong>Jungle-Inspired Ambience</strong>
+                <span>Lush greenery & warm lighting</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🌏</div>
+              <div>
+                <strong>World Cuisine</strong>
+                <span>Indian, Italian, Japanese & more</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🎉</div>
+              <div>
+                <strong>Celebrations Welcome</strong>
+                <span>Birthdays, anniversaries & events</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">👨‍👩‍👧‍👦</div>
+              <div>
+                <strong>Family Friendly</strong>
+                <span>Something for every generation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="section menu">
+    <div class="container">
+      <div class="section-header" id="menu-header">
+        <span class="section-tag">Our Menu</span>
+        <h2 class="section-title">Curated for Every Palate</h2>
+        <p class="section-desc">From smoky tandoori classics to delicate dim sums — a journey across cuisines, all under one roof.</p>
+      </div>
+
+      <div class="menu-tabs" id="menu-tabs">
+        <button class="menu-tab active" data-category="signatures">Signatures</button>
+        <button class="menu-tab" data-category="starters">Starters</button>
+        <button class="menu-tab" data-category="mains">Mains</button>
+        <button class="menu-tab" data-category="desserts">Desserts & Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="menu-cta" id="menu-cta">
+        <p>₹400 – ₹1,600 per person</p>
+        <button class="btn-primary" id="btn-order">
+          <span>Order Now</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <div class="section-header" id="gallery-header">
+        <span class="section-tag">Gallery</span>
+        <h2 class="section-title">Moments at Kuhoo</h2>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item large">
+          <img src="images/hero.png" alt="Restaurant interior" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Ambience</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/food.png" alt="Signature dishes" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Cuisine</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/celebration.png" alt="Celebrations" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Celebrations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="section reviews">
+    <div class="container">
+      <div class="section-header" id="reviews-header">
+        <span class="section-tag">Guest Reviews</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+      <div class="reviews-wrapper">
+        <div class="review-rating-card" id="review-rating-card">
+          <div class="rating-big">4.6</div>
+          <div class="rating-stars">★★★★★</div>
+          <div class="rating-count">2,070 reviews</div>
+          <div class="rating-bars">
+            <div class="bar-row"><span>5</span><div class="bar"><div class="bar-fill" style="width:72%"></div></div></div>
+            <div class="bar-row"><span>4</span><div class="bar"><div class="bar-fill" style="width:18%"></div></div></div>
+            <div class="bar-row"><span>3</span><div class="bar"><div class="bar-fill" style="width:6%"></div></div></div>
+            <div class="bar-row"><span>2</span><div class="bar"><div class="bar-fill" style="width:2%"></div></div></div>
+            <div class="bar-row"><span>1</span><div class="bar"><div class="bar-fill" style="width:2%"></div></div></div>
+          </div>
+        </div>
+        <div class="reviews-carousel" id="reviews-carousel">
+          <div class="review-card" id="review-1">
+            <div class="review-header">
+              <div class="review-avatar">MR</div>
+              <div>
+                <div class="review-name">Mivaan Rajpurohit</div>
+                <div class="review-date">6 months ago</div>
+              </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"My captain, Mahesh Sunar, gave me excellent recommendations based on my preferences. He was very knowledgeable about the menu. Every item I tried was absolutely delicious!"</p>
+          </div>
+          <div class="review-card" id="review-2">
+            <div class="review-header">
+              <div class="review-avatar">DR</div>
+              <div>
+                <div class="review-name">Darshansinh Rana</div>
+                <div class="review-date">3 months ago</div>
+              </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Best atmosphere! Great for celebrations. Quality food with good quantity. The entire vibe is unmatched compared to other restaurants in Mehsana."</p>
+          </div>
+          <div class="review-card" id="review-3">
+            <div class="review-header">
+              <div class="review-avatar">TS</div>
+              <div>
+                <div class="review-name">Dr Tarul Suthar Patel</div>
+                <div class="review-date">6 months ago</div>
+              </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"We felt like we were dining in a calm jungle oasis! The serenity, vibes, surroundings and interior totally justify the name Kuhoo. Every dish was worth its cost."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info" id="contact-info">
+          <span class="section-tag">Visit Us</span>
+          <h2 class="section-title">Your Table Awaits</h2>
+          <div class="info-items">
+            <div class="info-item" id="info-address">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Address</strong>
+                <p>Survey No. 1383, Mehsana Bypass,<br>near Railway Flyover, Panchot,<br>Mehsana, Gujarat 384005</p>
+              </div>
+            </div>
+            <div class="info-item" id="info-hours">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <strong>Hours</strong>
+                <p>Daily: 11:00 AM – 11:00 PM</p>
+              </div>
+            </div>
+            <div class="info-item" id="info-phone">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Reservations</strong>
+                <p><a href="tel:8160368400">81603 68400</a></p>
+              </div>
+            </div>
+            <div class="info-item" id="info-email">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:playnova97@gmail.com">playnova97@gmail.com</a></p>
+              </div>
+            </div>
+            <div class="info-item" id="info-price">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+              </div>
+              <div>
+                <strong>Price Range</strong>
+                <p>₹400 – ₹1,600 per person</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper" id="contact-form-wrapper">
+          <div class="reservation-card">
+            <h3>Reserve a Table</h3>
+            <form id="reservation-form" class="reservation-form">
+              <div class="form-group">
+                <label for="res-name">Name</label>
+                <input type="text" id="res-name" placeholder="Your name" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-date">Date</label>
+                  <input type="date" id="res-date" required>
+                </div>
+                <div class="form-group">
+                  <label for="res-time">Time</label>
+                  <select id="res-time" required>
+                    <option value="">Select</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>6:00 PM</option>
+                    <option>7:00 PM</option>
+                    <option>8:00 PM</option>
+                    <option>9:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-guests">Guests</label>
+                  <select id="res-guests" required>
+                    <option value="">Guests</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option selected>4</option>
+                    <option>6</option>
+                    <option>8</option>
+                    <option>10+</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="res-phone">Phone</label>
+                  <input type="tel" id="res-phone" placeholder="+91" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="res-occasion">Occasion (Optional)</label>
+                <select id="res-occasion">
+                  <option value="">None</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Date Night</option>
+                  <option>Business</option>
+                  <option>Family Gathering</option>
+                </select>
+              </div>
+              <button type="submit" class="btn-primary btn-full" id="btn-submit-reservation">
+                <span>Confirm Reservation</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-gujarati">કુહૂ</span>
+            <span class="logo-english">Kuhoo</span>
+          </div>
+          <p>Where every meal becomes a memory.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Quick Links</h4>
+          <a href="#about">Our Story</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Services</h4>
+          <a href="#">Dine-in</a>
+          <a href="#">Drive-through</a>
+          <a href="#">No-contact Delivery</a>
+          <a href="#">Private Events</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Connect</h4>
+          <a href="tel:8160368400">81603 68400</a>
+          <a href="mailto:playnova97@gmail.com">playnova97@gmail.com</a>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="https://maps.google.com" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kuhoo કુહૂ. All rights reserved. Mehsana, Gujarat.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <div class="floating-cta" id="floating-cta">
+    <a href="tel:09586326300" class="float-btn call" id="float-call" aria-label="Call now">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    </a>
+  </div>
+
+  <!-- Reservation Confirmation Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal-confirmation">
+      <div class="modal-icon">✓</div>
+      <h3>Reservation Confirmed!</h3>
+      <p>We'll call you at the provided number to confirm your booking. See you soon at Kuhoo!</p>
+      <button class="btn-primary" id="modal-close">
+        <span>Done</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
